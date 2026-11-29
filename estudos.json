@@ -1,0 +1,24 @@
+{
+  "estudos": [
+    {
+      "id": "anpd",
+      "icone": "🛡️",
+      "tipo": "Concurso",
+      "titulo": "Concurso ANPD",
+      "descricao": "Aulas em blocos, cartões de revisão, mapas mentais e questões no estilo da banca, com a lei sempre à mão. Começa pelo ECA Digital.",
+      "tags": ["proteção de dados", "ECA Digital", "questões", "leis"],
+      "nota": "Questões, cartões e progresso exigem permissão (login Google).",
+      "url": "https://paulorltenorio.github.io/estudo-anpd/"
+    },
+    {
+      "id": "ml",
+      "icone": "🤖",
+      "tipo": "Estudo",
+      "titulo": "Machine Learning",
+      "descricao": "Duas trilhas progressivas (ML clássico; redes neurais, imagens e áudio) com cartões, laboratórios interativos, quiz e código.",
+      "tags": ["machine learning", "Python", "laboratórios"],
+      "nota": "Aplicativo Streamlit: se estiver “dormindo”, clique em acordar e aguarde cerca de um minuto.",
+      "url": "https://estudo-machine-learning.streamlit.app"
+    }
+  ]
+}
