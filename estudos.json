@@ -11,6 +11,16 @@
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al/"
     },
     {
+      "id": "sefaz-al-questoes",
+      "icone": "🎯",
+      "tipo": "Concurso",
+      "titulo": "SEFAZ AL: TI por questões",
+      "descricao": "68 questões de certo ou errado comentadas, em 10 blocos de banco de dados, ciência de dados e IA, com simulações, simulado e revisão.",
+      "tags": ["questões", "Cebraspe", "IA", "simulações"],
+      "nota": "O progresso fica salvo no próprio aparelho.",
+      "url": "https://paulorltenorio.github.io/estudo-sefaz-al-questoes/"
+    },
+    {
       "id": "anpd",
       "icone": "🛡️",
       "tipo": "Concurso",
