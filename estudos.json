@@ -1,6 +1,16 @@
 {
   "estudos": [
     {
+      "id": "sefaz-al",
+      "icone": "🧾",
+      "tipo": "Concurso",
+      "titulo": "TI para a SEFAZ AL",
+      "descricao": "Banco de dados, dados para decisão e inteligência artificial em 18 aulas curtas, com simulações para mexer, questões comentadas, simulado e revisão.",
+      "tags": ["banco de dados", "IA", "simulações", "questões"],
+      "nota": "O progresso fica salvo no próprio aparelho.",
+      "url": "https://paulorltenorio.github.io/estudo-sefaz-al/"
+    },
+    {
       "id": "anpd",
       "icone": "🛡️",
       "tipo": "Concurso",
