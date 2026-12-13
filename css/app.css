@@ -13,6 +13,10 @@ h1{font-size:2rem;margin:0 0 .2em}.sub{color:var(--suave);margin:0 0 28px}
 h2{margin:.3em 0 0;font-size:1.3rem}.card p{margin:.2em 0;color:var(--suave)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:8px 0 0;padding:0}.tags li{font-size:.78rem;border:1px solid var(--linha);border-radius:99px;padding:1px 9px;color:var(--suave)}
 .nota{font-size:.85rem}.abrir{margin-top:auto;padding-top:12px;font-weight:700;color:var(--prim)}
+.voltar{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--prim);text-decoration:none}
+.voltar[hidden]{display:none}
+.card.pasta{border-width:2px;border-color:var(--prim);box-shadow:6px 6px 0 -1px var(--card),6px 6px 0 1px var(--linha),var(--sombra);margin:0 6px 6px 0}
+.itens{list-style:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--linha);font-size:.92rem}
 .rodape{margin-top:36px;color:var(--suave);font-size:.82rem;text-align:center}
 .carregando,.aviso{color:var(--suave)}
 @media (prefers-reduced-motion:reduce){.card{transition:none}}

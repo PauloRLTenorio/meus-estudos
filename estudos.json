@@ -1,7 +1,18 @@
 {
+  "pastas": [
+    {
+      "id": "sefaz-al",
+      "icone": "📁",
+      "tipo": "Pasta",
+      "titulo": "SEFAZ Alagoas",
+      "descricao": "Os estudos do concurso num lugar só: banco de dados e IA (por aulas e por questões) e sistemas e infraestrutura."
+    }
+  ],
   "estudos": [
     {
       "id": "sefaz-al",
+      "pasta": "sefaz-al",
+      "rotulo": "Dados e IA · por aulas",
       "icone": "🧾",
       "tipo": "Concurso",
       "titulo": "TI para a SEFAZ AL",
@@ -12,16 +23,20 @@
     },
     {
       "id": "sefaz-al-questoes",
+      "pasta": "sefaz-al",
+      "rotulo": "Dados e IA · por questões",
       "icone": "🎯",
       "tipo": "Concurso",
       "titulo": "SEFAZ AL: TI por questões",
-      "descricao": "68 questões de certo ou errado comentadas, em 10 blocos de banco de dados, ciência de dados e IA, com simulações, simulado e revisão.",
+      "descricao": "68 questões de certo ou errado comentadas, em 10 blocos de banco de dados, ciência de dados e IA, com desenhos para mexer em cada assunto, simulado e revisão.",
       "tags": ["questões", "Cebraspe", "IA", "simulações"],
       "nota": "O progresso fica salvo no próprio aparelho.",
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al-questoes/"
     },
     {
       "id": "sefaz-al-sistemas",
+      "pasta": "sefaz-al",
+      "rotulo": "Sistemas, infra e segurança",
       "icone": "🧩",
       "tipo": "Concurso",
       "titulo": "SEFAZ AL: Sistemas e Infra",
