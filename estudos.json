@@ -25,7 +25,7 @@
       "icone": "🧩",
       "tipo": "Concurso",
       "titulo": "SEFAZ AL: Sistemas e Infra",
-      "descricao": "Uma história só, em 11 paradas visuais: ágeis, arquitetura, APIs, testes, Git, nuvem, DevOps, contêineres, ITIL e autenticação. Com simulações, jogo de gatilhos, questões e o que falta do edital.",
+      "descricao": "Uma história só, em 11 paradas visuais: ágeis, arquitetura, APIs, testes, Git, nuvem, DevOps, contêineres, ITIL e autenticação. Com simulações, jogo de gatilhos, questões e o que falta do edital. Mais 7 aulas de reforço de segurança, criadas pelo Claude e marcadas com ✍️.",
       "tags": ["desenvolvimento", "infraestrutura", "simulações", "questões"],
       "nota": "O progresso fica salvo no próprio aparelho.",
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al-sistemas/"
