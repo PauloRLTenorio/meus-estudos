@@ -5,7 +5,7 @@
       "icone": "📁",
       "tipo": "Pasta",
       "titulo": "SEFAZ Alagoas",
-      "descricao": "Os estudos do concurso num lugar só: banco de dados e IA (por aulas e por questões) e sistemas e infraestrutura."
+      "descricao": "Os estudos do concurso num lugar só: banco de dados e IA (por aulas e por questões), sistemas e infraestrutura e reforma tributária."
     }
   ],
   "estudos": [
@@ -44,6 +44,18 @@
       "tags": ["desenvolvimento", "infraestrutura", "simulações", "questões"],
       "nota": "O progresso fica salvo no próprio aparelho.",
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al-sistemas/"
+    },
+    {
+      "id": "sefaz-al-reforma",
+      "pasta": "sefaz-al",
+      "rotulo": "Reforma Tributária · EC 132/23",
+      "icone": "🧮",
+      "tipo": "Concurso",
+      "titulo": "SEFAZ AL: revisão da EC 132/23",
+      "descricao": "Só a Emenda Constitucional 132/23, em 12 blocos: transições, IBS e CBS, compras governamentais, Comitê Gestor e fundos. 29 questões comentadas, 15 simulações, simulado e revisão.",
+      "tags": ["reforma tributária", "EC 132/23", "simulações", "questões"],
+      "nota": "O progresso fica salvo no próprio aparelho.",
+      "url": "https://paulorltenorio.github.io/estudo-sefaz-al-reforma/"
     },
     {
       "id": "anpd",
