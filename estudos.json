@@ -108,6 +108,21 @@
       "url": "https://paulorltenorio.github.io/estudo-receita-anpd/"
     },
     {
+      "id": "receita-estrategia",
+      "icone": "📚",
+      "tipo": "Concurso",
+      "titulo": "Receita Federal: estudo no Estratégia",
+      "descricao": "Os cursos pós-edital do Estratégia para Analista-Tributário comparados com o edital da FGV, na ordem de peso, e uma calculadora de horas por dia até a prova.",
+      "tags": [
+        "Receita Federal",
+        "Estratégia",
+        "edital",
+        "plano de estudo"
+      ],
+      "nota": "Em andamento: vou acrescentando disciplinas.",
+      "url": "https://paulorltenorio.github.io/estudo-receita-estrategia/"
+    },
+    {
       "id": "ml",
       "icone": "🤖",
       "tipo": "Estudo",
