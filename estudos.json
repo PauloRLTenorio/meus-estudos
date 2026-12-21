@@ -17,7 +17,12 @@
       "tipo": "Concurso",
       "titulo": "TI para a SEFAZ AL",
       "descricao": "Banco de dados, dados para decisão e inteligência artificial em 18 aulas curtas, com simulações para mexer, questões comentadas, simulado e revisão.",
-      "tags": ["banco de dados", "IA", "simulações", "questões"],
+      "tags": [
+        "banco de dados",
+        "IA",
+        "simulações",
+        "questões"
+      ],
       "nota": "O progresso fica salvo no próprio aparelho.",
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al/"
     },
@@ -29,7 +34,12 @@
       "tipo": "Concurso",
       "titulo": "SEFAZ AL: TI por questões",
       "descricao": "68 questões de certo ou errado comentadas, em 10 blocos de banco de dados, ciência de dados e IA, com desenhos para mexer em cada assunto, simulado e revisão.",
-      "tags": ["questões", "Cebraspe", "IA", "simulações"],
+      "tags": [
+        "questões",
+        "Cebraspe",
+        "IA",
+        "simulações"
+      ],
       "nota": "O progresso fica salvo no próprio aparelho.",
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al-questoes/"
     },
@@ -41,7 +51,12 @@
       "tipo": "Concurso",
       "titulo": "SEFAZ AL: Sistemas e Infra",
       "descricao": "Uma história só, em 11 paradas visuais: ágeis, arquitetura, APIs, testes, Git, nuvem, DevOps, contêineres, ITIL e autenticação. Com simulações, jogo de gatilhos, questões e o que falta do edital. Mais 7 aulas de reforço de segurança, criadas pelo Claude e marcadas com ✍️.",
-      "tags": ["desenvolvimento", "infraestrutura", "simulações", "questões"],
+      "tags": [
+        "desenvolvimento",
+        "infraestrutura",
+        "simulações",
+        "questões"
+      ],
       "nota": "O progresso fica salvo no próprio aparelho.",
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al-sistemas/"
     },
@@ -53,7 +68,12 @@
       "tipo": "Concurso",
       "titulo": "SEFAZ AL: revisão da EC 132/23",
       "descricao": "Só a Emenda Constitucional 132/23, em 12 blocos: transições, IBS e CBS, compras governamentais, Comitê Gestor e fundos. 29 questões comentadas, 15 simulações, simulado e revisão.",
-      "tags": ["reforma tributária", "EC 132/23", "simulações", "questões"],
+      "tags": [
+        "reforma tributária",
+        "EC 132/23",
+        "simulações",
+        "questões"
+      ],
       "nota": "O progresso fica salvo no próprio aparelho.",
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al-reforma/"
     },
@@ -63,9 +83,29 @@
       "tipo": "Concurso",
       "titulo": "Concurso ANPD",
       "descricao": "Aulas em blocos, cartões de revisão, mapas mentais e questões no estilo da banca, com a lei sempre à mão. Começa pelo ECA Digital.",
-      "tags": ["proteção de dados", "ECA Digital", "questões", "leis"],
+      "tags": [
+        "proteção de dados",
+        "ECA Digital",
+        "questões",
+        "leis"
+      ],
       "nota": "Questões, cartões e progresso exigem permissão (login Google).",
       "url": "https://paulorltenorio.github.io/estudo-anpd/"
+    },
+    {
+      "id": "receita-anpd",
+      "icone": "🗓️",
+      "tipo": "Concurso",
+      "titulo": "Painel Receita Federal e ANPD",
+      "descricao": "Contagem de dias para a prova, registro do que foi estudado, revisões em 1, 7 e 30 dias, cronômetro de 60 minutos e ciclo de 3 dias para treinar a discursiva.",
+      "tags": [
+        "Receita Federal",
+        "ANPD",
+        "revisões",
+        "discursiva"
+      ],
+      "nota": "O progresso fica salvo no próprio aparelho; use o backup para levar para outro.",
+      "url": "https://paulorltenorio.github.io/estudo-receita-anpd/"
     },
     {
       "id": "ml",
@@ -73,7 +113,11 @@
       "tipo": "Estudo",
       "titulo": "Machine Learning",
       "descricao": "Duas trilhas progressivas (ML clássico; redes neurais, imagens e áudio) com cartões, laboratórios interativos, quiz e código.",
-      "tags": ["machine learning", "Python", "laboratórios"],
+      "tags": [
+        "machine learning",
+        "Python",
+        "laboratórios"
+      ],
       "nota": "Aplicativo Streamlit: se estiver “dormindo”, clique em acordar e aguarde cerca de um minuto.",
       "url": "https://estudo-machine-learning.streamlit.app"
     }
