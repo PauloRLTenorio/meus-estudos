@@ -108,6 +108,21 @@
       "url": "https://paulorltenorio.github.io/estudo-receita-anpd/"
     },
     {
+      "id": "visao-geral",
+      "icone": "🗺️",
+      "tipo": "Concurso",
+      "titulo": "Visão geral: Receita Federal × ANPD",
+      "descricao": "Mapa interativo com zoom das disciplinas dos dois concursos, o que serve para os dois, e os pesos e formatos das provas.",
+      "tags": [
+        "Receita Federal",
+        "ANPD",
+        "disciplinas",
+        "pesos"
+      ],
+      "nota": "Pesos por disciplina da ANPD são estimativas: o edital não divide.",
+      "url": "https://paulorltenorio.github.io/estudo-visao-geral/"
+    },
+    {
       "id": "receita-estrategia",
       "icone": "📚",
       "tipo": "Concurso",
