@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Concursos 2027: Receita Federal e ANPD</title>
+<style>
+ body{margin:0;background:#f1f3f8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1b1b1b;line-height:1.45}
+ header{background:#14213d;color:#fff;padding:18px 16px}
+ header h1{margin:0;font-size:21px} header p{margin:6px 0 0;font-size:13.5px;color:#cfd8ee}
+ main{max-width:760px;margin:0 auto;padding:12px}
+ .datas{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+ .d{flex:1;min-width:210px;border-radius:10px;padding:8px 12px;font-size:13.5px;border:1px solid}
+ .d b{font-size:20px}
+ .rf{background:#e8f0fc;border-color:#b9d0f5;color:#123f82}.an{background:#e5f6f1;border-color:#a9dccf;color:#0a5e4a}
+ h2{font-size:14px;color:#555;text-transform:uppercase;letter-spacing:.04em;margin:18px 4px 6px}
+ a.c{display:flex;gap:12px;background:#fff;border-radius:12px;padding:13px 14px;margin-bottom:10px;text-decoration:none;color:inherit;box-shadow:0 1px 4px rgba(0,0,0,.12);border-left:6px solid #14213d}
+ a.c.rf2{border-left-color:#1d5fbf}a.c.an2{border-left-color:#0e8a6d}
+ .ic{font-size:26px}
+ .c b{display:block;font-size:15.5px}.c span{font-size:13px;color:#555}
+ .tag{display:inline-block;font-size:11px;background:#eef1f6;border-radius:20px;padding:1px 8px;margin-top:4px;color:#445}
+ .ob{background:#fff7e0;border-left:4px solid #fca311;border-radius:6px;padding:8px 10px;font-size:13px;margin:12px 0}
+</style>
+</head>
+<body>
+<header>
+ <h1>Concursos 2027: Receita Federal e ANPD</h1>
+ <p>Tudo dos dois concursos num lugar só</p>
+</header>
+<main>
+ <div class="datas">
+  <div class="d rf">Receita (Analista) · 21/03/2027<br><b id="dr">–</b> dias</div>
+  <div class="d an">ANPD (Cargo 1, Dados) · 18/04/2027<br><b id="da">–</b> dias</div>
+ </div>
+
+ <h2>1. Entender os concursos</h2>
+ <a class="c" href="https://paulorltenorio.github.io/estudo-visao-geral/">
+  <div class="ic">🗺️</div>
+  <div><b>Visão geral: Receita × ANPD</b><span>Disciplinas, pesos, provas lado a lado e o que serve para os dois.</span><br><span class="tag">pesos da ANPD são estimativas</span></div>
+ </a>
+
+ <h2>2. Planejar as horas</h2>
+ <a class="c rf2" href="https://paulorltenorio.github.io/estudo-receita-estrategia/">
+  <div class="ic">⏱️</div>
+  <div><b>Receita: horas por dia (Estratégia)</b><span>Cursos pós-edital capítulo por capítulo, com calculadora de horas por dia até 19/03.</span><br><span class="tag">em andamento: acrescento cursos</span></div>
+ </a>
+
+ <h2>3. Registrar o estudo</h2>
+ <a class="c" href="https://paulorltenorio.github.io/estudo-receita-estrategia/../estudo-receita-anpd/" id="painel">
+  <div class="ic">📋</div>
+  <div><b>Painel de estudo</b><span>Contagem regressiva, registro do que estudou, revisões em 1, 7 e 30 dias e cronômetro da discursiva.</span><br><span class="tag">o progresso fica salvo no aparelho</span></div>
+ </a>
+
+ <h2>4. Material da ANPD</h2>
+ <a class="c an2" href="https://paulorltenorio.github.io/estudo-anpd/">
+  <div class="ic">📚</div>
+  <div><b>Estudo ANPD (versão em desenvolvimento)</b><span>O site de questões, cartões e progresso que você já tinha começado. Pede login Google e pode demorar para carregar.</span></div>
+ </a>
+
+ <div class="ob">Dica: comece pela Visão geral, depois a calculadora de horas, e use o painel no dia a dia.</div>
+</main>
+<script>
+document.getElementById('painel').href='https://paulorltenorio.github.io/estudo-receita-anpd/';
+function dias(iso){const a=new Date(iso+'T00:00:00'),h=new Date();h.setHours(0,0,0,0);return Math.round((a-h)/864e5);}
+document.getElementById('dr').textContent=dias('2027-03-21');
+document.getElementById('da').textContent=dias('2027-04-18');
+</script>
+</body>
+</html>

@@ -78,64 +78,19 @@
       "url": "https://paulorltenorio.github.io/estudo-sefaz-al-reforma/"
     },
     {
-      "id": "anpd",
-      "icone": "🛡️",
+      "id": "concursos-2027",
+      "icone": "🎯",
       "tipo": "Concurso",
-      "titulo": "Concurso ANPD",
-      "descricao": "Aulas em blocos, cartões de revisão, mapas mentais e questões no estilo da banca, com a lei sempre à mão. Começa pelo ECA Digital.",
-      "tags": [
-        "proteção de dados",
-        "ECA Digital",
-        "questões",
-        "leis"
-      ],
-      "nota": "Questões, cartões e progresso exigem permissão (login Google).",
-      "url": "https://paulorltenorio.github.io/estudo-anpd/"
-    },
-    {
-      "id": "receita-anpd",
-      "icone": "🗓️",
-      "tipo": "Concurso",
-      "titulo": "Painel Receita Federal e ANPD",
-      "descricao": "Contagem de dias para a prova, registro do que foi estudado, revisões em 1, 7 e 30 dias, cronômetro de 60 minutos e ciclo de 3 dias para treinar a discursiva.",
+      "titulo": "Concursos 2027: Receita Federal e ANPD",
+      "descricao": "Tudo dos dois concursos num lugar só: visão geral, horas por dia, painel de registro e o material da ANPD.",
       "tags": [
         "Receita Federal",
         "ANPD",
-        "revisões",
-        "discursiva"
-      ],
-      "nota": "O progresso fica salvo no próprio aparelho; use o backup para levar para outro.",
-      "url": "https://paulorltenorio.github.io/estudo-receita-anpd/"
-    },
-    {
-      "id": "visao-geral",
-      "icone": "🗺️",
-      "tipo": "Concurso",
-      "titulo": "Visão geral: Receita Federal × ANPD",
-      "descricao": "Mapa interativo com zoom das disciplinas dos dois concursos, o que serve para os dois, e os pesos e formatos das provas.",
-      "tags": [
-        "Receita Federal",
-        "ANPD",
-        "disciplinas",
-        "pesos"
-      ],
-      "nota": "Pesos por disciplina da ANPD são estimativas: o edital não divide.",
-      "url": "https://paulorltenorio.github.io/estudo-visao-geral/"
-    },
-    {
-      "id": "receita-estrategia",
-      "icone": "📚",
-      "tipo": "Concurso",
-      "titulo": "Receita Federal: estudo no Estratégia",
-      "descricao": "Os cursos pós-edital do Estratégia para Analista-Tributário comparados com o edital da FGV, na ordem de peso, e uma calculadora de horas por dia até a prova.",
-      "tags": [
-        "Receita Federal",
-        "Estratégia",
-        "edital",
+        "2027",
         "plano de estudo"
       ],
-      "nota": "Em andamento: vou acrescentando disciplinas.",
-      "url": "https://paulorltenorio.github.io/estudo-receita-estrategia/"
+      "nota": "Reúne os quatro estudos que estavam soltos.",
+      "url": "https://paulorltenorio.github.io/meus-estudos/concursos-2027/"
     },
     {
       "id": "ml",
