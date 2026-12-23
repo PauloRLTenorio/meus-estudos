@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Visão geral · Receita Federal (Analista)</title>
+<style>
+:root{--l:#2a78d6;--q:#1baf7a;--r:#eda100;--tx:#1b1f2a;--mut:#667085;--line:#e4e8f1}
+*{box-sizing:border-box}
+body{margin:0;background:#eef1f7;color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.4}
+header{background:#14213d;color:#fff;padding:16px}header a{color:#c9d4f0;font-size:13px;text-decoration:none}h1{font-size:18px;margin:6px 0 0}
+main{max-width:900px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:14px;padding:14px;margin-bottom:12px}
+h2{font-size:15px;margin:0 0 10px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.kpi{background:#fff;border-radius:14px;padding:12px 6px;text-align:center}.kpi b{display:block;font-size:26px}.kpi span{font-size:12px;color:var(--mut)}
+@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-bottom:8px}.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}
+.m{padding:9px 0;border-top:1px solid var(--line)}
+.mh{display:flex;justify-content:space-between;gap:8px;font-size:14px}.mh b{font-weight:600}
+.m small{color:var(--mut);font-size:12px}
+.bar{display:flex;gap:2px;height:14px;margin:5px 0 3px}.bar i{display:block;border-radius:3px;min-width:2px}
+.prog{height:6px;background:#e8ecf5;border-radius:4px;overflow:hidden;margin:4px 0}.prog i{display:block;height:100%;background:var(--q)}
+.sem{display:flex;align-items:flex-end;gap:3px;height:140px}
+.sem div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;height:100%;cursor:pointer}
+.sem i{display:block;border-radius:2px}.sem div.hoje{outline:2px solid #14213d;outline-offset:2px;border-radius:3px}
+.eixo{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:6px}
+#info{font-size:13px;margin-top:8px;min-height:20px}
+.dias{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;text-align:center}.dias div{background:#f6f8fc;border-radius:10px;padding:8px 2px}.dias b{display:block;font-size:14px}.dias span{font-size:12px;color:var(--mut)}
+details summary{cursor:pointer;font-weight:600;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}td,th{padding:6px 3px;border-bottom:1px solid var(--line);text-align:right}td:first-child,th:first-child{text-align:left}th{font-size:11.5px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><a href="./">‹ Concursos 2027</a> · <a href="/painel-receita/">Painel do dia</a> · <a href="/estudo-receita-estrategia/">Escolher capítulos</a><h1>Visão geral · Receita Federal, Analista-Tributário</h1></header>
+<main>
+<div class="kpis" id="kpis"></div>
+<section class="card"><h2>Matérias: onde vai o seu tempo</h2>
+<div class="leg"><span><i style="background:var(--l)"></i>Leitura</span><span><i style="background:var(--q)"></i>Questões</span><span><i style="background:var(--r)"></i>Revisão</span></div>
+<div id="mats"></div></section>
+<section class="card"><h2>Carga por semana</h2><div class="sem" id="sem"></div><div class="eixo" id="eixo"></div><div id="info">Toque numa barra para ver a semana.</div></section>
+<section class="card"><h2>Um dia típico (com questões e revisão)</h2><div class="dias" id="dias"></div></section>
+<section class="card"><details><summary>Ver em tabela</summary><div id="tab"></div></details></section>
+</main>
+<script src="/painel-receita/gerar.js?v=1"></script>
+<script src="/painel-receita/estado.js?v=1"></script>
+<script>
+const $=id=>document.getElementById(id);
+const get=f=>fetch('/painel-receita/'+f+'?t='+Date.now()).then(r=>r.json());
+const h=m=>Math.round(m/60)+'h';
+const hm=m=>{m=Math.round(m/5)*5;return Math.floor(m/60)+'h'+String(m%60).padStart(2,'0')};
+const br=d=>d.slice(8)+'/'+d.slice(5,7);
+let D,C,PADRAO,nuvemMarcas={};
+function feitos(){
+  let loc={};try{loc=JSON.parse(localStorage.getItem('painel_receita_local_v1'))||{}}catch(e){}
+  const m={...nuvemMarcas};(loc.plano||[]).forEach(id=>{if(!m[id])m[id]=[1,1]});
+  Object.entries(loc.marcas||{}).forEach(([id,v])=>{if(!m[id]||v[1]>m[id][1])m[id]=v});
+  return new Set([...(D.planoFeito||[]),...Object.keys(m).filter(id=>m[id][0])]);
+}
+function render(){
+  const P=Estado.planoDe(C,PADRAO,Estado.ler()),F=feitos(),hoje=Estado.hoje(),datas=Object.keys(P.dias).sort();
+  const z=()=>({l:0,q:0,r:0,feito:0,ini:null,fim:null}),s={},sem={},dd=[[],[],[],[],[],[],[]];
+  datas.forEach(d=>{const v=P.dias[d],dt=new Date(d+'T12:00');
+    const seg=new Date(dt);seg.setDate(dt.getDate()-(dt.getDay()+6)%7);const k=seg.getFullYear()+'-'+String(seg.getMonth()+1).padStart(2,'0')+'-'+String(seg.getDate()).padStart(2,'0');
+    const w=sem[k]=sem[k]||z();
+    if(v.itens[0]&&v.itens[0].disc!=='rev')dd[dt.getDay()].push(v.leit+v.ques);
+    v.itens.forEach(i=>{const x=s[i.disc]=s[i.disc]||z(),fim=i.disc==='rev';
+      const l=i.rev||fim?0:i.min,r=i.rev?i.min:fim?i.min:0,q=fim?i.min*.5:i.rev?0:i.min*(P.fator-1);
+      [x,w].forEach(o=>{o.l+=l;o.q+=q;o.r+=r});
+      if(F.has(i.id))x.feito+=l+q+r;x.ini=x.ini||d;x.fim=d;});
+  });
+  const tot=Object.values(s).reduce((a,x)=>a+x.l+x.q+x.r,0),fe=Object.values(s).reduce((a,x)=>a+x.feito,0);
+  const faltam=datas.filter(d=>d>=hoje).length;
+  $('kpis').innerHTML=[[Math.max(0,Math.round((new Date('2027-03-21T12:00')-new Date(hoje+'T12:00'))/864e5)),'dias até a prova'],[faltam,'dias de estudo'],[h(tot),'no plano todo'],[Math.round(fe/tot*100)+'%','já feito']].map(k=>'<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join('');
+  const lista=D.disciplinas.filter(d=>s[d.id]).map(d=>({...d,x:s[d.id]})).sort((a,b)=>b.pts-a.pts||(b.x.l-a.x.l));
+  if(s.rev)lista.push({nome:'Revisão final e simulado',pts:0,curso:'',x:s.rev});
+  const max=Math.max(...lista.map(d=>d.x.l+d.x.q+d.x.r));
+  $('mats').innerHTML=lista.map(d=>{const x=d.x,t=x.l+x.q+x.r,p=Math.round(x.feito/t*100),b=(v,c)=>v?'<i style="width:'+v/max*100+'%;background:var(--'+c+')"></i>':'';
+    return '<div class="m"><div class="mh"><b>'+d.nome+'</b><span><b>'+h(t)+'</b>'+(d.pts?' · '+d.pts+' pts':'')+'</span></div><div class="bar">'+b(x.l,'l')+b(x.q,'q')+b(x.r,'r')+'</div><small>'+(x.l?h(x.l)+' leitura · ':'')+h(x.q)+' questões'+(x.r?' · '+h(x.r)+' revisão':'')+' · de '+br(x.ini)+' a '+br(x.fim)+' · '+p+'% feito</small><div class="prog"><i style="width:'+p+'%"></i></div></div>'}).join('');
+  const ws=Object.keys(sem).sort(),mw=Math.max(...ws.map(k=>sem[k].l+sem[k].q+sem[k].r));
+  $('sem').innerHTML=ws.map(k=>{const w=sem[k],seg=(v,c)=>v?'<i style="height:'+v/mw*100+'%;background:var(--'+c+')"></i>':'';
+    const atual=hoje>=k&&(new Date(hoje)-new Date(k))/864e5<7;
+    return '<div data-k="'+k+'" class="'+(atual?'hoje':'')+'">'+seg(w.r,'r')+seg(w.q,'q')+seg(w.l,'l')+'</div>'}).join('');
+  $('sem').querySelectorAll('div').forEach(e=>e.onclick=()=>{const w=sem[e.dataset.k];$('info').innerHTML='Semana de <b>'+br(e.dataset.k)+'</b>: <b>'+h(w.l+w.q+w.r)+'</b> ('+h(w.l)+' leitura, '+h(w.q)+' questões, '+h(w.r)+' revisão)'});
+  $('eixo').innerHTML='<span>'+br(ws[0])+'</span><span>contorno = esta semana</span><span>'+br(ws[ws.length-1])+'</span>';
+  const med=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
+  $('dias').innerHTML=[['Dom',0],['Seg',1],['Ter',2],['Qua',3],['Qui',4],['Sex',5]].map(([n,i])=>'<div><span>'+n+'</span><b>'+hm(med(dd[i]))+'</b></div>').join('');
+  $('tab').innerHTML='<table><tr><th>Matéria</th><th>Leitura</th><th>Questões</th><th>Revisão</th><th>Total</th></tr>'+lista.map(d=>'<tr><td>'+d.nome+'</td><td>'+h(d.x.l)+'</td><td>'+h(d.x.q)+'</td><td>'+h(d.x.r)+'</td><td><b>'+h(d.x.l+d.x.q+d.x.r)+'</b></td></tr>').join('')+'</table>';
+}
+(async()=>{
+  [D,C,PADRAO]=await Promise.all([get('dados.json'),get('cursos.json'),get('plano.json')]);render();
+  try{
+    const b='https://www.gstatic.com/firebasejs/12.19.0/';
+    const [a,au,fs]=await Promise.all(['app','auth','firestore-lite'].map(n=>import(b+'firebase-'+n+'.js')));
+    const app=a.initializeApp({apiKey:'AIzaSyD3t1TyD-VWDVId7ZhWR609u8zBIIoZfe4',authDomain:'anpd-estudo.firebaseapp.com',projectId:'anpd-estudo',appId:'1:907040684491:web:856bfb30187ea220299e4e'});
+    const db=fs.getFirestore(app);
+    au.onAuthStateChanged(au.getAuth(app),async u=>{if(!u)return;try{await Estado.sincronizar({fs,db});const s=await fs.getDoc(fs.doc(db,'estudo','receita'));if(s.exists())nuvemMarcas=s.data().marcas||{};render()}catch(e){}});
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
