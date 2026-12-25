@@ -45,7 +45,7 @@ table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}td,th{pa
 </main>
 <script src="/painel-receita/gerar.js?v=1"></script>
 <script src="/painel-receita/estado.js?v=3"></script>
-<script src="/painel-receita/nuvem.js?v=1"></script>
+<script src="/painel-receita/nuvem.js?v=2"></script>
 <script>
 const $=id=>document.getElementById(id);
 const get=f=>fetch('/painel-receita/'+f+'?t='+Date.now()).then(r=>r.json());
@@ -92,8 +92,8 @@ function render(){
 (async()=>{
   [D,C,PADRAO]=await Promise.all([get('dados.json'),get('cursos.json'),get('plano.json')]);render();
   try{
-    const {au,fs,auth,db,migrar}=await ligarFirebase();
-    au.onAuthStateChanged(auth,async u=>{if(!u)return;try{await migrar();await Estado.sincronizar({fs,db});const s=await fs.getDoc(fs.doc(db,'estudo','receita'));if(s.exists())nuvemMarcas=s.data().marcas||{};render()}catch(e){}});
+    const {au,fs,auth,db}=await ligarFirebase();
+    au.onAuthStateChanged(auth,async u=>{if(!u)return;try{await Estado.sincronizar({fs,db});const s=await fs.getDoc(fs.doc(db,'estudo','receita'));if(s.exists())nuvemMarcas=s.data().marcas||{};render()}catch(e){}});
   }catch(e){}
 })();
 </script>
