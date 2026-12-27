@@ -23,60 +23,68 @@
  .bs{display:flex;gap:8px;flex-wrap:wrap}
  h2{font-size:14px;color:var(--suave);text-transform:uppercase;letter-spacing:.04em;margin:22px 4px 8px}
  a{color:var(--azul)}li{margin-bottom:8px}summary{cursor:pointer;font-weight:600}
+ .qa{margin:10px 0 0}.qa p{margin:0}.q{font-size:14px;color:var(--suave)}
+ .a{display:block;width:100%;text-align:left;font:inherit;font-size:19px;font-weight:600;color:inherit;background:none;border:0;padding:4px 0;cursor:pointer}
+ .a small{display:block;font-size:14px;font-weight:400}
+ .a.h{color:transparent;background:var(--cz);border-radius:8px}.a.h *{color:transparent}
+ .a.h::after{content:"tocar para ver";display:block;margin-top:-1.55em;text-align:center;font-size:14px;font-weight:400;color:var(--suave)}
+ .barra{position:sticky;bottom:0;background:var(--bg);padding:10px 0;z-index:2}
+ .h3{font-weight:700;margin:0}
+ .ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:8px}.ex div{background:var(--cz);border-radius:10px;padding:8px 12px}
+ .barra button{flex:1;font-size:14px;padding:8px 6px;white-space:nowrap}.barra{flex-wrap:nowrap}
 </style>
 </head>
 <body>
 <header><a href="index.html#0">‹ Fixação · Legislação Tributária</a><h1>IPI zero na Zona Franca: as 3 portas</h1><p>Legislação Tributária · IPI · LC 214/2025, art. 454</p></header>
 <main>
-<div class="g"><p class="n">A peça que dá sentido</p><p style="margin:4px 0 0">Em 2027 o IPI cai a zero em quase tudo, <b>menos</b> no que Manaus produz com incentivo: assim o concorrente de fora continua pagando. O art. 454 cuida dos produtos da própria Zona Franca que tinham <b>IPI baixo</b>: para eles também zera, e a compensação vem em crédito de CBS.</p></div>
-<div class="bs" style="margin:14px 0"><button class="b" id="hide" aria-pressed="false">Esconder e lembrar</button></div>
-<div class="g"><p class="n">Por que existe</p><p class="v">Proteger a vantagem da Zona Franca</p><p class="n">Vale a partir de <button class="k">1º/1/2027</button></p></div>
-<div class="s">↓</div>
-<div class="g"><p class="n">Porta 1 · quanto era o IPI?</p><p class="v">Menor que <button class="k">6,5%</button></p><p class="n">Olhando a TIPI de <button class="k">31/12/2023</button></p></div>
-<div class="s">e</div>
-<div class="g"><p class="n">Porta 2 · tem raiz em Manaus? (basta uma)</p><div class="duo">
-<div><p class="n">Já fabricava</p><p><b>Industrializado na ZFM em <button class="k">2024</button></b></p></div>
-<div><p class="n">Ou tinha projeto</p><p><b>Aprovado pelo CAS (Suframa) de <button class="k">1/1/2022</button> até a <button class="k">publicação da LC 214 (16/1/2025)</button></b></p></div></div></div>
-<div class="s">mas</div>
-<div class="g no"><p class="n">Porta 3 · trava</p><p class="v">É bem de <button class="k">informática ou comunicação (TIC)</button>? Fica de fora</p></div>
-<div class="s">passou pelas três ↓</div>
-<div class="g ok"><p class="v">IPI = <button class="k">zero</button></p><p>e, no lugar, ganha <button class="k">crédito presumido de CBS</button></p></div>
-
+<h2>Primeiro, entenda a ideia</h2>
+<div class="g"><p style="margin:0"><b>1.</b> Fábrica em Manaus tem IPI reduzido ou isento; a de fora paga. Essa diferença é a <b>vantagem</b> de Manaus.</p><p style="margin:8px 0 0"><b>2.</b> Em 2027 o IPI vai a zero em quase tudo. Se zerasse em tudo, a de fora também não pagaria, e a vantagem sumiria.</p><p style="margin:8px 0 0"><b>3.</b> Por isso o IPI continua nos produtos que Manaus fabrica com incentivo.</p><p style="margin:8px 0 0"><b>4.</b> O art. 454 abre uma exceção: se o IPI daquele produto era pequeno (menor que 6,5%), ele <b>zera para todo mundo</b>, dentro e fora de Manaus. Para compensar, a fábrica de Manaus ganha um <b>crédito de CBS</b> (um abatimento na CBS que ela deve).</p><div class="ex"><div><b>Produto A · IPI 10%</b><br>Continua. A de fora paga 10%, a de Manaus segue com o benefício.</div><div><b>Produto B · IPI 5%</b><br>Zera para as duas. Como a vantagem no IPI sumiu, Manaus recebe crédito de CBS.</div></div><p class="n" style="margin-top:8px">Exemplo inventado para ilustrar; B precisa cumprir as portas abaixo.</p></div>
+<h2>Agora grave: responda antes de abrir</h2>
+<div class="g"><div class="qa"><p class="q">Para que existe essa regra?</p><button class="a">Proteger a vantagem da Zona Franca de Manaus</button></div><div class="qa"><p class="q">A partir de quando vale?</p><button class="a">1º de janeiro de 2027</button></div></div>
+<p class="n" style="margin:14px 4px 6px">Para o IPI zerar, o produto precisa vencer <b>as três portas</b>. Falhou em uma, parou.</p>
+<div class="g "><p class="h3">Porta 1 · O IPI dele era pequeno?</p><div class="qa"><p class="q">Pequeno é abaixo de quanto?</p><button class="a">Menor que 6,5%<small>6,5% exato já não entra</small></button></div><div class="qa"><p class="q">Em qual tabela eu olho?</p><button class="a">Na TIPI que valia em 31/12/2023<small>TIPI é a tabela oficial com a % de IPI de cada produto</small></button></div></div>
+<div class="s">passou? e também…</div>
+<div class="g "><p class="h3">Porta 2 · Ele tem ligação com Manaus?</p><p class="n">Basta uma das duas.</p><div class="qa"><p class="q">Se já era fabricado lá, em que ano?</p><button class="a">Industrializado na ZFM em 2024</button></div><div class="qa"><p class="q">Se ainda não, o que serve?</p><button class="a">Projeto aprovado pelo CAS<small>CAS é o conselho da Suframa, que cuida da Zona Franca</small></button></div><div class="qa"><p class="q">Aprovado em que período?</p><button class="a">De 1/1/2022 a 16/1/2025<small>16/1/2025 é a data da LC 214</small></button></div></div>
+<div class="s">passou? falta a trava</div>
+<div class="g no"><p class="h3">Porta 3 · Ele está na exceção?</p><div class="qa"><p class="q">Quem fica de fora mesmo passando nas outras?</p><button class="a">Bem de informática ou comunicação (TIC)</button></div></div>
+<div class="s">venceu as três ↓</div>
+<div class="g ok"><p class="h3">Resultado</p><div class="qa"><p class="q">O que acontece com o IPI?</p><button class="a">Zera</button></div><div class="qa"><p class="q">E o que Manaus ganha no lugar?</p><button class="a">Crédito presumido de CBS</button></div></div>
+<div class="barra bs"><button class="b" id="hide">Esconder tudo</button><button class="b" id="um">Abrir próxima</button><button class="b" id="all">Abrir tudo</button></div>
 <h2>Treine com casos</h2>
 <div class="g"><p class="n" id="num"></p><p id="caso" style="margin:4px 0 12px;font-weight:600"></p>
-<div class="bs"><button class="b" id="sim">IPI zera</button><button class="b" id="nao">Não zera por esta regra</button><button class="b" id="prox">Próximo caso</button></div>
+<div class="bs"><button class="b" id="sim">IPI zera</button><button class="b" id="nao">Não zera por esta regra</button></div>
+<div class="bs" style="margin-top:8px"><button class="b" id="ant">← Caso anterior</button><button class="b" id="prox">Próximo caso →</button></div>
 <p id="fb" aria-live="polite" style="margin:12px 0 0;min-height:1.6em"></p></div>
 
 <h2>Quando rever</h2>
-<div class="g"><p style="margin:0">Amanhã, depois de 3 dias e depois de 7. Antes de olhar, toque em <b>Esconder e lembrar</b> e tente dizer cada <b>?</b>.</p></div>
+<div class="g"><p style="margin:0">Amanhã, depois de 3 dias e depois de 7. Toque em <b>Esconder tudo</b> e responda em voz alta antes de abrir cada uma.</p></div>
 
-<h2>Sobre este quadro</h2>
-<div class="g"><details><summary>Por que foi montado assim (com as pesquisas)</summary>
-<ul>
-<li><b>Só 3 portas:</b> guardamos de cabeça <a href="https://pubmed.ncbi.nlm.nih.gov/11515286/">cerca de 4 blocos por vez</a> (Cowan, 2001).</li>
-<li><b>Caminho com setas:</b> estudar <a href="https://link.springer.com/doi/10.1007/s10648-017-9403-9">mapas de conceitos</a> ajuda, com efeito moderado.</li>
-<li><b>Cor e rótulo junto do dado:</b> <a href="https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf">sinalizar e aproximar texto e figura</a> (Mayer).</li>
-<li><b>Esconder e casos:</b> testar a memória <a href="https://pubmed.ncbi.nlm.nih.gov/16507066/">fixa mais que reler</a> (Roediger e Karpicke, 2006).</li>
-<li><b>Voltar em outros dias:</b> autoteste e revisão espaçada foram as <a href="https://www.aft.org/ae/fall2013/dunlosky">técnicas mais bem avaliadas</a> (Dunlosky, 2013).</li>
-</ul>
-<p class="n">As pesquisas sustentam os princípios; se este quadro funciona para você, só o seu teste dirá.</p></details></div>
+<h2>Receita para usar em outros assuntos</h2>
+<div class="g"><p style="margin:0 0 0"><b>1. Entenda o porquê antes.</b> Uma historinha com exemplo dá onde pendurar os números.<br><span class="n">Em outro assunto: pergunte "que problema essa regra resolve?" <a href="https://www.aft.org/ae/fall2013/dunlosky">Dunlosky, 2013: perguntar "por quê" ajuda de forma moderada.</a></span></p><p style="margin:12px 0 0"><b>2. Corte em poucos blocos.</b> A cabeça segura uns 4 de cada vez.<br><span class="n">Em outro assunto: junte os detalhes em 3 ou 4 grupos com nome. <a href="https://pubmed.ncbi.nlm.nih.gov/11515286/">Cowan, 2001.</a></span></p><p style="margin:12px 0 0"><b>3. Desenhe o caminho.</b> Setas mostram o que vem antes e o que depende de quê.<br><span class="n">Em outro assunto: condições viram portas; espécies viram árvore; prazos viram linha do tempo. <a href="https://link.springer.com/doi/10.1007/s10648-017-9403-9">Schroeder e colegas, 2018.</a></span></p><p style="margin:12px 0 0"><b>4. Cor e rótulo junto do dado.</b> O olho não precisa procurar a qual regra o número pertence.<br><span class="n">Em outro assunto: uma cor só para exceção e outra para resultado. <a href="https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf">Mayer.</a></span></p><p style="margin:12px 0 0"><b>5. Esconda e tente lembrar.</b> O esforço de puxar da memória fixa mais que reler.<br><span class="n">Em outro assunto: transforme cada dado em uma pergunta. <a href="https://pubmed.ncbi.nlm.nih.gov/16507066/">Roediger e Karpicke, 2006.</a></span></p><p style="margin:12px 0 0"><b>6. Volte em outros dias.</b> Espaçar vence estudar tudo de uma vez.<br><span class="n">Em outro assunto: reveja em 1, 3 e 7 dias (os intervalos são uma sugestão prática). <a href="https://www.aft.org/ae/fall2013/dunlosky">Dunlosky, 2013.</a></span></p><p class="n" style="margin-top:12px">As pesquisas sustentam os princípios; se este quadro funciona para você, só o seu teste dirá.</p></div>
 <p class="n" style="margin:12px 4px">Fonte da regra: <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm">LC 214/2025, art. 454</a>, conferida em 27/12/2026.</p>
 </main>
 <script>
-const $=x=>document.getElementById(x),ks=[...document.querySelectorAll('.k')],hb=$('hide');let on=false;
-hb.onclick=()=>{on=!on;ks.forEach(k=>k.classList.toggle('h',on));hb.textContent=on?'Mostrar tudo':'Esconder e lembrar';hb.setAttribute('aria-pressed',on)};
-ks.forEach(k=>k.onclick=()=>k.classList.remove('h'));
+const $=x=>document.getElementById(x),as=[...document.querySelectorAll('.a')];
+$('hide').onclick=()=>{as.forEach(a=>a.classList.add('h'));as[0].scrollIntoView({block:'center',behavior:'smooth'})};
+$('all').onclick=()=>as.forEach(a=>a.classList.remove('h'));
+$('um').onclick=()=>{const a=as.find(x=>x.classList.contains('h'));if(a){a.classList.remove('h');a.scrollIntoView({block:'center',behavior:'smooth'})}};
+as.forEach(a=>a.onclick=()=>a.classList.remove('h'));
+// caso: texto, portas 1, 2 e 3 (1 = passou), explicação
 const C=[
-['Ventilador. TIPI em 2023: 5%. Fabricado na ZFM em 2024.',1,'Passou pelas três portas.'],
-['Produto com TIPI de 10%, fabricado na ZFM em 2024.',0,'Parou na porta 1: não é menor que 6,5%.'],
-['TIPI de 3%. Não fabricava em 2024, mas teve projeto aprovado pelo CAS em março de 2023.',1,'Na porta 2 basta uma das duas opções.'],
-['Computador. TIPI de 4%, fabricado na ZFM em 2024.',0,'Parou na porta 3: é bem de TIC.'],
-['TIPI de exatamente 6,5%, fabricado na ZFM em 2024.',0,'Pegadinha: a lei diz inferior a 6,5%.'],
-['TIPI de 5%. Projeto aprovado em 2021 e nada fabricado em 2024.',0,'Parou na porta 2: o projeto é anterior a 2022.']];
+['Ventilador. TIPI em 2023: 5%. Fabricado na ZFM em 2024.',[1,1,1],'Venceu as três.'],
+['Produto com TIPI de 10%, fabricado na ZFM em 2024.',[0,1,1],'10% não é menor que 6,5%.'],
+['TIPI de 3%. Não fabricava em 2024, mas teve projeto aprovado pelo CAS em março de 2023.',[1,1,1],'Na porta 2 basta uma das duas opções.'],
+['Computador. TIPI de 4%, fabricado na ZFM em 2024.',[1,1,0],'É bem de TIC: a trava vale mesmo passando nas outras.'],
+['TIPI de exatamente 6,5%, fabricado na ZFM em 2024.',[0,1,1],'Pegadinha: a lei diz inferior a 6,5%.'],
+['TIPI de 5%. Projeto aprovado em 2021 e nada fabricado em 2024.',[1,0,1],'O projeto é anterior a 2022.']];
 let i=0;
 function mostra(){$('num').textContent='Caso '+(i+1)+' de '+C.length;$('caso').textContent=C[i][0];$('fb').textContent=''}
-function resp(r){const ok=r===C[i][1];$('fb').textContent=(ok?'✅ Certo. ':'❌ Ainda não. ')+C[i][2];$('fb').style.color=ok?'var(--ok)':'var(--no)'}
-$('sim').onclick=()=>resp(1);$('nao').onclick=()=>resp(0);$('prox').onclick=()=>{i=(i+1)%C.length;mostra()};mostra();
+function resp(r){const [,p,why]=C[i],ok=r===(p.every(x=>x)?1:0);
+ $('fb').textContent=(ok?'Certo. ':'Ainda não. ')+p.map((x,k)=>'Porta '+(k+1)+' '+(x?'✅':'❌')).join(' · ')+'. '+why;
+ $('fb').style.color=ok?'var(--ok)':'var(--no)'}
+$('sim').onclick=()=>resp(1);$('nao').onclick=()=>resp(0);
+$('prox').onclick=()=>{i=(i+1)%C.length;mostra()};$('ant').onclick=()=>{i=(i+C.length-1)%C.length;mostra()};
+mostra();
 </script>
 </body>
 </html>
