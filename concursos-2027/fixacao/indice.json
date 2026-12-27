@@ -1,0 +1,1115 @@
+{
+ "materias": [
+  {
+   "nome": "Legislação Tributária",
+   "assuntos": [
+    {
+     "nome": "IPI",
+     "itens": [
+      {
+       "titulo": "IPI zero na Zona Franca de Manaus: as 3 portas",
+       "descricao": "LC 214, art. 454. Quadro, esconder e lembrar e 6 casos.",
+       "url": "ipi-zona-franca.html",
+       "criado": "2026-12-27"
+      }
+     ]
+    },
+    {
+     "nome": "Imposto de Renda – Noções Gerais",
+     "itens": []
+    },
+    {
+     "nome": "IRPF",
+     "itens": []
+    },
+    {
+     "nome": "IRPJ",
+     "itens": []
+    },
+    {
+     "nome": "ITR",
+     "itens": []
+    },
+    {
+     "nome": "IOF",
+     "itens": []
+    },
+    {
+     "nome": "CIDE e CSLL",
+     "itens": []
+    },
+    {
+     "nome": "PIS-COFINS",
+     "itens": []
+    },
+    {
+     "nome": "IRRF – Retenções na Fonte",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Legislação Tributária sobre o Consumo (LTC)",
+   "assuntos": [
+    {
+     "nome": "CBS (LC 214)",
+     "itens": []
+    },
+    {
+     "nome": "Imposto Seletivo (LC 214)",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Legislação Aduaneira",
+   "assuntos": [
+    {
+     "nome": "Jurisdição Aduaneira e controle de veículos",
+     "itens": []
+    },
+    {
+     "nome": "Tributação sobre o comércio exterior",
+     "itens": []
+    },
+    {
+     "nome": "Controle aduaneiro de mercadorias e serviços aduaneiros",
+     "itens": []
+    },
+    {
+     "nome": "Regimes aduaneiros especiais",
+     "itens": []
+    },
+    {
+     "nome": "Regimes aduaneiros em áreas especiais",
+     "itens": []
+    },
+    {
+     "nome": "Infrações e penalidades aduaneiras",
+     "itens": []
+    },
+    {
+     "nome": "Contencioso aduaneiro",
+     "itens": []
+    },
+    {
+     "nome": "Facilitação de comércio e programas de conformidade (OEA)",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Direito Tributário",
+   "assuntos": [
+    {
+     "nome": "Conceito de Tributo",
+     "itens": []
+    },
+    {
+     "nome": "Princípios Tributários",
+     "itens": []
+    },
+    {
+     "nome": "Imunidades Tributárias",
+     "itens": []
+    },
+    {
+     "nome": "Competência Tributária",
+     "itens": []
+    },
+    {
+     "nome": "Legislação Tributária",
+     "itens": []
+    },
+    {
+     "nome": "Obrigação Tributária",
+     "itens": []
+    },
+    {
+     "nome": "Responsabilidade Tributária",
+     "itens": []
+    },
+    {
+     "nome": "Crédito Tributário: Constituição e Lançamento",
+     "itens": []
+    },
+    {
+     "nome": "Suspensão do Crédito Tributário",
+     "itens": []
+    },
+    {
+     "nome": "Exclusão do Crédito Tributário",
+     "itens": []
+    },
+    {
+     "nome": "Extinção do Crédito Tributário",
+     "itens": []
+    },
+    {
+     "nome": "Garantias e Privilégios do Crédito Tributário",
+     "itens": []
+    },
+    {
+     "nome": "Administração Tributária",
+     "itens": []
+    },
+    {
+     "nome": "Impostos da União",
+     "itens": []
+    },
+    {
+     "nome": "Impostos dos Estados e do DF",
+     "itens": []
+    },
+    {
+     "nome": "Impostos Municipais",
+     "itens": []
+    },
+    {
+     "nome": "IBS - Regras Constitucionais",
+     "itens": []
+    },
+    {
+     "nome": "CBS - Regras Constitucionais",
+     "itens": []
+    },
+    {
+     "nome": "LC 123/2006 - Simples Nacional",
+     "itens": []
+    },
+    {
+     "nome": "Decreto 70.235/1972 - Processo Administrativo Fiscal (só PDF)",
+     "itens": []
+    },
+    {
+     "nome": "LC 225/2026 - Código de Defesa do Contribuinte (só PDF)",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Direito Previdenciário",
+   "assuntos": [
+    {
+     "nome": "Seguridade Social",
+     "itens": []
+    },
+    {
+     "nome": "Origem e evolução legislativa da Seguridade Social",
+     "itens": []
+    },
+    {
+     "nome": "Legislação Previdenciária",
+     "itens": []
+    },
+    {
+     "nome": "Regimes Previdenciários",
+     "itens": []
+    },
+    {
+     "nome": "Filiação, inscrição e segurados do RGPS",
+     "itens": []
+    },
+    {
+     "nome": "Dependentes do RGPS",
+     "itens": []
+    },
+    {
+     "nome": "Manutenção e perda da qualidade de segurado",
+     "itens": []
+    },
+    {
+     "nome": "Financiamento da Seguridade Social",
+     "itens": []
+    },
+    {
+     "nome": "Salário de contribuição",
+     "itens": []
+    },
+    {
+     "nome": "Arrecadação e recolhimento",
+     "itens": []
+    },
+    {
+     "nome": "Decadência e prescrição",
+     "itens": []
+    },
+    {
+     "nome": "Isenções e parcelamentos de contribuições",
+     "itens": []
+    },
+    {
+     "nome": "Crimes contra a Previdência Social",
+     "itens": []
+    },
+    {
+     "nome": "Ilícito tributário previdenciário",
+     "itens": []
+    },
+    {
+     "nome": "Período de carência",
+     "itens": []
+    },
+    {
+     "nome": "RPPS",
+     "itens": []
+    },
+    {
+     "nome": "Previdência complementar na CF/88",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Contabilidade",
+   "assuntos": [
+    {
+     "nome": "Conceitos, objetivos e finalidades da contabilidade",
+     "itens": []
+    },
+    {
+     "nome": "Patrimônio: componentes patrimoniais, ativo, passivo e situação líquida",
+     "itens": []
+    },
+    {
+     "nome": "Sistema de contas, contas patrimoniais e de resultado",
+     "itens": []
+    },
+    {
+     "nome": "Fatos contábeis, variações patrimoniais e plano de contas",
+     "itens": []
+    },
+    {
+     "nome": "Livros obrigatórios e balancete de verificação",
+     "itens": []
+    },
+    {
+     "nome": "Apuração do resultado",
+     "itens": []
+    },
+    {
+     "nome": "Demonstrações contábeis: obrigatoriedade e elaboração",
+     "itens": []
+    },
+    {
+     "nome": "Operações com mercadorias (estoques e CMV)",
+     "itens": []
+    },
+    {
+     "nome": "Depreciação, amortização e exaustão",
+     "itens": []
+    },
+    {
+     "nome": "Redução ao valor recuperável de ativos (CPC 01)",
+     "itens": []
+    },
+    {
+     "nome": "Ativos intangíveis",
+     "itens": []
+    },
+    {
+     "nome": "Passivos, folha de pagamento e receitas antecipadas",
+     "itens": []
+    },
+    {
+     "nome": "Provisões, passivos e ativos contingentes (CPC 25)",
+     "itens": []
+    },
+    {
+     "nome": "Operações financeiras ativas e passivas",
+     "itens": []
+    },
+    {
+     "nome": "Patrimônio líquido",
+     "itens": []
+    },
+    {
+     "nome": "Patrimônio líquido, parte II e distribuição do resultado",
+     "itens": []
+    },
+    {
+     "nome": "Demonstração do Resultado do Exercício (DRE)",
+     "itens": []
+    },
+    {
+     "nome": "Demonstração do Resultado Abrangente",
+     "itens": []
+    },
+    {
+     "nome": "Demonstração do Fluxo de Caixa (DFC)",
+     "itens": []
+    },
+    {
+     "nome": "Demonstração do Valor Adicionado (DVA)",
+     "itens": []
+    },
+    {
+     "nome": "Estrutura conceitual (CPC 00)",
+     "itens": []
+    },
+    {
+     "nome": "Demonstrações contábeis: apresentação (CPC 26)",
+     "itens": []
+    },
+    {
+     "nome": "Propriedade para investimento (CPC 28)",
+     "itens": []
+    },
+    {
+     "nome": "Ativo não circulante mantido para venda (CPC 31)",
+     "itens": []
+    },
+    {
+     "nome": "Participações societárias (CPC 18)",
+     "itens": []
+    },
+    {
+     "nome": "Tributos sobre o lucro (CPC 32)",
+     "itens": []
+    },
+    {
+     "nome": "Receita de contrato com cliente (CPC 47)",
+     "itens": []
+    },
+    {
+     "nome": "Apresentação e divulgação (CPC 51)",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Fluência em Dados",
+   "assuntos": [
+    {
+     "nome": "Computação em nuvens",
+     "itens": []
+    },
+    {
+     "nome": "Segurança da informação",
+     "itens": []
+    },
+    {
+     "nome": "Python",
+     "itens": []
+    },
+    {
+     "nome": "Bibliotecas de visualização para Python",
+     "itens": []
+    },
+    {
+     "nome": "R e visualização",
+     "itens": []
+    },
+    {
+     "nome": "Visualização em JavaScript",
+     "itens": []
+    },
+    {
+     "nome": "Fluência em Dados: conceitos e métricas",
+     "itens": []
+    },
+    {
+     "nome": "Governança de dados",
+     "itens": []
+    },
+    {
+     "nome": "Bancos de dados",
+     "itens": []
+    },
+    {
+     "nome": "Modelagem de dados",
+     "itens": []
+    },
+    {
+     "nome": "Bancos de dados relacionais",
+     "itens": []
+    },
+    {
+     "nome": "SQL",
+     "itens": []
+    },
+    {
+     "nome": "Principais SGBDs relacionais",
+     "itens": []
+    },
+    {
+     "nome": "ETL, Business Intelligence e Data Warehouse",
+     "itens": []
+    },
+    {
+     "nome": "Análise de dados",
+     "itens": []
+    },
+    {
+     "nome": "Big Data",
+     "itens": []
+    },
+    {
+     "nome": "Soluções para Big Data",
+     "itens": []
+    },
+    {
+     "nome": "Nuvem para Big Data",
+     "itens": []
+    },
+    {
+     "nome": "Bancos de dados não relacionais",
+     "itens": []
+    },
+    {
+     "nome": "Capítulo 20 (não consegui ler o título)",
+     "itens": []
+    },
+    {
+     "nome": "Inteligência Artificial: conceitos",
+     "itens": []
+    },
+    {
+     "nome": "Aprendizado de máquina",
+     "itens": []
+    },
+    {
+     "nome": "Processamento de linguagem natural",
+     "itens": []
+    },
+    {
+     "nome": "Microsoft Fabric",
+     "itens": []
+    },
+    {
+     "nome": "Versionamento de código (Git)",
+     "itens": []
+    },
+    {
+     "nome": "Política de IA / Portaria 647",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Língua Portuguesa",
+   "assuntos": [
+    {
+     "nome": "Ortografia e acentuação gráfica",
+     "itens": []
+    },
+    {
+     "nome": "Classes de palavras: substantivos, adjetivos, artigos, pronomes, advérbios; colocação pronominal",
+     "itens": []
+    },
+    {
+     "nome": "Classes de palavras: preposições e conjunções",
+     "itens": []
+    },
+    {
+     "nome": "Verbos: tempos e modos",
+     "itens": []
+    },
+    {
+     "nome": "Processos de formação e flexão de palavras",
+     "itens": []
+    },
+    {
+     "nome": "Sintaxe: frase, oração, período, coordenação e subordinação",
+     "itens": []
+    },
+    {
+     "nome": "Pontuação",
+     "itens": []
+    },
+    {
+     "nome": "Concordância nominal e verbal",
+     "itens": []
+    },
+    {
+     "nome": "Regência e crase",
+     "itens": []
+    },
+    {
+     "nome": "Organização do texto, coerência e coesão",
+     "itens": []
+    },
+    {
+     "nome": "Semântica",
+     "itens": []
+    },
+    {
+     "nome": "Tipos de organização textual",
+     "itens": []
+    },
+    {
+     "nome": "Compreensão e interpretação de textos",
+     "itens": []
+    },
+    {
+     "nome": "Variação linguística e norma-padrão",
+     "itens": []
+    },
+    {
+     "nome": "Inferências e relações lógicas",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Raciocínio Lógico Matemático",
+   "assuntos": [
+    {
+     "nome": "Teoria dos Conjuntos",
+     "itens": []
+    },
+    {
+     "nome": "Conjuntos Numéricos",
+     "itens": []
+    },
+    {
+     "nome": "Operações Básicas",
+     "itens": []
+    },
+    {
+     "nome": "Unidades de Medida",
+     "itens": []
+    },
+    {
+     "nome": "Múltiplos e Divisores; MMC e MDC",
+     "itens": []
+    },
+    {
+     "nome": "Frações, Razão e Proporção",
+     "itens": []
+    },
+    {
+     "nome": "Regra de Três Simples e Composta",
+     "itens": []
+    },
+    {
+     "nome": "Porcentagem",
+     "itens": []
+    },
+    {
+     "nome": "Juros Simples",
+     "itens": []
+    },
+    {
+     "nome": "Juros Compostos",
+     "itens": []
+    },
+    {
+     "nome": "Equações do 1º grau",
+     "itens": []
+    },
+    {
+     "nome": "Geometria Plana",
+     "itens": []
+    },
+    {
+     "nome": "Geometria Espacial",
+     "itens": []
+    },
+    {
+     "nome": "Plano Cartesiano",
+     "itens": []
+    },
+    {
+     "nome": "Análise Combinatória",
+     "itens": []
+    },
+    {
+     "nome": "Probabilidade",
+     "itens": []
+    },
+    {
+     "nome": "Diagramas, Tabelas e Gráficos",
+     "itens": []
+    },
+    {
+     "nome": "Raciocínio Sequencial",
+     "itens": []
+    },
+    {
+     "nome": "Problemas de Lógica I",
+     "itens": []
+    },
+    {
+     "nome": "Problemas de Lógica II",
+     "itens": []
+    },
+    {
+     "nome": "Estruturas Lógicas I",
+     "itens": []
+    },
+    {
+     "nome": "Estruturas Lógicas II",
+     "itens": []
+    },
+    {
+     "nome": "Equivalências e Negações Lógicas",
+     "itens": []
+    },
+    {
+     "nome": "Diagramas Lógicos",
+     "itens": []
+    },
+    {
+     "nome": "Lógica de Primeira Ordem",
+     "itens": []
+    },
+    {
+     "nome": "Lógica de Argumentação",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Estatística",
+   "assuntos": [
+    {
+     "nome": "Apresentação de Dados",
+     "itens": []
+    },
+    {
+     "nome": "Médias",
+     "itens": []
+    },
+    {
+     "nome": "Medidas Separatrizes ou Quantis",
+     "itens": []
+    },
+    {
+     "nome": "Moda",
+     "itens": []
+    },
+    {
+     "nome": "Medidas de Dispersão",
+     "itens": []
+    },
+    {
+     "nome": "Análise Combinatória",
+     "itens": []
+    },
+    {
+     "nome": "Probabilidade",
+     "itens": []
+    },
+    {
+     "nome": "Variáveis Discretas",
+     "itens": []
+    },
+    {
+     "nome": "Bernoulli, Binomial, Poisson",
+     "itens": []
+    },
+    {
+     "nome": "Exponencial, Normal, soma de variáveis",
+     "itens": []
+    },
+    {
+     "nome": "Amostragem",
+     "itens": []
+    },
+    {
+     "nome": "Estimação Pontual e Intervalar",
+     "itens": []
+    },
+    {
+     "nome": "Testes de Hipóteses",
+     "itens": []
+    },
+    {
+     "nome": "Correlação e Regressão Linear Simples",
+     "itens": []
+    },
+    {
+     "nome": "Regressão Linear Múltipla e Logística",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Direito Constitucional",
+   "assuntos": [
+    {
+     "nome": "Teoria Geral da Constituição",
+     "itens": []
+    },
+    {
+     "nome": "Princípios constitucionais e fundamentais",
+     "itens": []
+    },
+    {
+     "nome": "Teoria Geral dos Direitos Fundamentais",
+     "itens": []
+    },
+    {
+     "nome": "Direitos e deveres individuais e coletivos (art. 5º)",
+     "itens": []
+    },
+    {
+     "nome": "Direitos e deveres (art. 5º), parte 2, remédios",
+     "itens": []
+    },
+    {
+     "nome": "Direitos sociais",
+     "itens": []
+    },
+    {
+     "nome": "Nacionalidade",
+     "itens": []
+    },
+    {
+     "nome": "Direitos políticos",
+     "itens": []
+    },
+    {
+     "nome": "Partidos políticos",
+     "itens": []
+    },
+    {
+     "nome": "Organização político-administrativa do Estado",
+     "itens": []
+    },
+    {
+     "nome": "Administração Pública e servidores",
+     "itens": []
+    },
+    {
+     "nome": "Poder Legislativo e fiscalização",
+     "itens": []
+    },
+    {
+     "nome": "Processo legislativo",
+     "itens": []
+    },
+    {
+     "nome": "Poder Executivo",
+     "itens": []
+    },
+    {
+     "nome": "Poder Judiciário e STF",
+     "itens": []
+    },
+    {
+     "nome": "Funções essenciais à Justiça",
+     "itens": []
+    },
+    {
+     "nome": "Defesa do Estado e das instituições democráticas",
+     "itens": []
+    },
+    {
+     "nome": "Sistema Tributário Nacional",
+     "itens": []
+    },
+    {
+     "nome": "Finanças públicas e orçamento",
+     "itens": []
+    },
+    {
+     "nome": "Ordem econômica e financeira",
+     "itens": []
+    },
+    {
+     "nome": "Ordem social",
+     "itens": []
+    },
+    {
+     "nome": "Disposições constitucionais gerais e ADCT",
+     "itens": []
+    },
+    {
+     "nome": "Controle de constitucionalidade",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Direito Administrativo",
+   "assuntos": [
+    {
+     "nome": "Princípios básicos da Administração Pública",
+     "itens": []
+    },
+    {
+     "nome": "Poderes administrativos",
+     "itens": []
+    },
+    {
+     "nome": "Ato administrativo: conceito, requisitos e atributos",
+     "itens": []
+    },
+    {
+     "nome": "Ato administrativo: anulação, revogação, convalidação",
+     "itens": []
+    },
+    {
+     "nome": "Organização administrativa",
+     "itens": []
+    },
+    {
+     "nome": "Consórcios públicos (Lei 11.107)",
+     "itens": []
+    },
+    {
+     "nome": "Terceiro Setor e entes paraestatais",
+     "itens": []
+    },
+    {
+     "nome": "Servidores públicos",
+     "itens": []
+    },
+    {
+     "nome": "Lei 8.112",
+     "itens": []
+    },
+    {
+     "nome": "Licitações (Lei 14.133)",
+     "itens": []
+    },
+    {
+     "nome": "Contratos da Administração (Lei 14.133)",
+     "itens": []
+    },
+    {
+     "nome": "Serviços públicos",
+     "itens": []
+    },
+    {
+     "nome": "Lei das PPPs (11.079)",
+     "itens": []
+    },
+    {
+     "nome": "Processo administrativo (Lei 9.784)",
+     "itens": []
+    },
+    {
+     "nome": "Bens públicos",
+     "itens": []
+    },
+    {
+     "nome": "Intervenção do Estado na propriedade",
+     "itens": []
+    },
+    {
+     "nome": "Controle da administração",
+     "itens": []
+    },
+    {
+     "nome": "Responsabilização da administração",
+     "itens": []
+    },
+    {
+     "nome": "Improbidade (Lei 8.429)",
+     "itens": []
+    },
+    {
+     "nome": "LGPD (Lei 13.709)",
+     "itens": []
+    },
+    {
+     "nome": "Lei de Acesso à Informação (12.527)",
+     "itens": []
+    },
+    {
+     "nome": "Revisão acelerada",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Administração Geral",
+   "assuntos": [
+    {
+     "nome": "Conceitos introdutórios",
+     "itens": []
+    },
+    {
+     "nome": "Teorias da Administração",
+     "itens": []
+    },
+    {
+     "nome": "Planejamento",
+     "itens": []
+    },
+    {
+     "nome": "Planejamento: ferramentas estratégicas",
+     "itens": []
+    },
+    {
+     "nome": "Organização",
+     "itens": []
+    },
+    {
+     "nome": "Direção e liderança",
+     "itens": []
+    },
+    {
+     "nome": "Motivação",
+     "itens": []
+    },
+    {
+     "nome": "Comunicação",
+     "itens": []
+    },
+    {
+     "nome": "Controle e indicadores",
+     "itens": []
+    },
+    {
+     "nome": "Cultura e clima",
+     "itens": []
+    },
+    {
+     "nome": "Gestão de processos",
+     "itens": []
+    },
+    {
+     "nome": "Gestão de projetos",
+     "itens": []
+    },
+    {
+     "nome": "Trabalho em equipe e grupos",
+     "itens": []
+    },
+    {
+     "nome": "Objetivos, características, desafios, políticas",
+     "itens": []
+    },
+    {
+     "nome": "Gestão do desempenho",
+     "itens": []
+    },
+    {
+     "nome": "Gestão por competências",
+     "itens": []
+    },
+    {
+     "nome": "Gestão de conflitos",
+     "itens": []
+    },
+    {
+     "nome": "Negociação",
+     "itens": []
+    },
+    {
+     "nome": "Gestão de riscos",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Administração Pública",
+   "assuntos": [
+    {
+     "nome": "Modelos de Administração Pública",
+     "itens": []
+    },
+    {
+     "nome": "Reformas Administrativas",
+     "itens": []
+    },
+    {
+     "nome": "Governabilidade, Governança, Accountability",
+     "itens": []
+    },
+    {
+     "nome": "Transparência",
+     "itens": []
+    },
+    {
+     "nome": "Governo Eletrônico",
+     "itens": []
+    },
+    {
+     "nome": "Gestão por Resultados",
+     "itens": []
+    },
+    {
+     "nome": "Empreendedorismo",
+     "itens": []
+    },
+    {
+     "nome": "Processos Participativos de Gestão Pública",
+     "itens": []
+    },
+    {
+     "nome": "Políticas Públicas",
+     "itens": []
+    },
+    {
+     "nome": "Políticas Públicas no Estado Brasileiro Contemporâneo",
+     "itens": []
+    },
+    {
+     "nome": "Políticas Públicas: federalismo, descentralização, sistemas",
+     "itens": []
+    },
+    {
+     "nome": "Gestão da Qualidade e excelência nos serviços públicos",
+     "itens": []
+    },
+    {
+     "nome": "Atendimento",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Finanças Públicas",
+   "assuntos": [
+    {
+     "nome": "Apresentação",
+     "itens": []
+    },
+    {
+     "nome": "Funções econômicas do Estado: alocativa, distributiva e estabilizadora",
+     "itens": []
+    },
+    {
+     "nome": "Financiamento da atuação estatal: ingressos e receitas públicas",
+     "itens": []
+    },
+    {
+     "nome": "3.2.1 Ingressos e receitas públicos: conceitos, distinções e classificações",
+     "itens": []
+    }
+   ]
+  },
+  {
+   "nome": "Língua Inglesa",
+   "assuntos": [
+    {
+     "nome": "Noções iniciais de inglês",
+     "itens": []
+    },
+    {
+     "nome": "Formação de frases, substantivos, artigos, pronomes e preposições",
+     "itens": []
+    },
+    {
+     "nome": "Conjunções, adjetivos, advérbios, prefixos e sufixos",
+     "itens": []
+    },
+    {
+     "nome": "Verbos frasais, auxiliares e modais",
+     "itens": []
+    },
+    {
+     "nome": "Presente, passado e futuro simples",
+     "itens": []
+    },
+    {
+     "nome": "Tempos verbais avançados",
+     "itens": []
+    },
+    {
+     "nome": "Idiomas, discursos, numerais, marcadores, question-tags",
+     "itens": []
+    },
+    {
+     "nome": "Questões comentadas FGV",
+     "itens": []
+    }
+   ]
+  }
+ ]
+}

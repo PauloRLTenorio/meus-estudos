@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>IPI zero na Zona Franca: as 3 portas</title>
+<style>
+ :root{--bg:#f1f3f8;--card:#fff;--tinta:#1b1b1b;--suave:#586070;--linha:#d9dee8;--azul:#1d5fbf;--ok:#0a6b3d;--okbg:#e3f5ea;--no:#a02626;--nobg:#fcebeb;--cz:#eef1f6}
+ @media(prefers-color-scheme:dark){:root{--bg:#0f1620;--card:#172230;--tinta:#e8eef4;--suave:#a3b3c3;--linha:#2b3b50;--azul:#7db8f5;--ok:#7fdcae;--okbg:#12301f;--no:#f3a0a0;--nobg:#331b1e;--cz:#213044}}
+ body{margin:0;background:var(--bg);color:var(--tinta);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+ header{background:#14213d;color:#fff;padding:14px 16px}header a{color:#fff}header h1{margin:6px 0 0;font-size:20px}header p{margin:4px 0 0;font-size:13.5px;color:#cfd8ee}
+ main{max-width:720px;margin:0 auto;padding:14px}
+ .g{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:14px 16px}
+ .n{font-size:13px;color:var(--suave);margin:0}.v{font-size:21px;font-weight:600;margin:2px 0}
+ .s{text-align:center;color:var(--suave);font-size:13px;margin:6px 0}
+ .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:8px}
+ .duo div{background:var(--cz);border-radius:10px;padding:8px 12px}.duo p{margin:0}
+ .no{background:var(--nobg);color:var(--no)}.ok{background:var(--okbg);color:var(--ok)}.no .n,.ok p{color:inherit;margin:0}
+ .k{font:inherit;color:var(--azul);background:none;border:0;border-bottom:2px solid var(--azul);padding:0;cursor:pointer}
+ .k.h{color:transparent;background:var(--cz);border-radius:4px;position:relative}.k.h::after{content:"?";position:absolute;inset:0;text-align:center;color:var(--tinta)}
+ button.b{font:inherit;background:var(--card);color:var(--tinta);border:1px solid var(--linha);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+ .bs{display:flex;gap:8px;flex-wrap:wrap}
+ h2{font-size:14px;color:var(--suave);text-transform:uppercase;letter-spacing:.04em;margin:22px 4px 8px}
+ a{color:var(--azul)}li{margin-bottom:8px}summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body>
+<header><a href="index.html#0">‹ Fixação · Legislação Tributária</a><h1>IPI zero na Zona Franca: as 3 portas</h1><p>Legislação Tributária · IPI · LC 214/2025, art. 454</p></header>
+<main>
+<div class="g"><p class="n">A peça que dá sentido</p><p style="margin:4px 0 0">Em 2027 o IPI cai a zero em quase tudo, <b>menos</b> no que Manaus produz com incentivo: assim o concorrente de fora continua pagando. O art. 454 cuida dos produtos da própria Zona Franca que tinham <b>IPI baixo</b>: para eles também zera, e a compensação vem em crédito de CBS.</p></div>
+<div class="bs" style="margin:14px 0"><button class="b" id="hide" aria-pressed="false">Esconder e lembrar</button></div>
+<div class="g"><p class="n">Por que existe</p><p class="v">Proteger a vantagem da Zona Franca</p><p class="n">Vale a partir de <button class="k">1º/1/2027</button></p></div>
+<div class="s">↓</div>
+<div class="g"><p class="n">Porta 1 · quanto era o IPI?</p><p class="v">Menor que <button class="k">6,5%</button></p><p class="n">Olhando a TIPI de <button class="k">31/12/2023</button></p></div>
+<div class="s">e</div>
+<div class="g"><p class="n">Porta 2 · tem raiz em Manaus? (basta uma)</p><div class="duo">
+<div><p class="n">Já fabricava</p><p><b>Industrializado na ZFM em <button class="k">2024</button></b></p></div>
+<div><p class="n">Ou tinha projeto</p><p><b>Aprovado pelo CAS (Suframa) de <button class="k">1/1/2022</button> até a <button class="k">publicação da LC 214 (16/1/2025)</button></b></p></div></div></div>
+<div class="s">mas</div>
+<div class="g no"><p class="n">Porta 3 · trava</p><p class="v">É bem de <button class="k">informática ou comunicação (TIC)</button>? Fica de fora</p></div>
+<div class="s">passou pelas três ↓</div>
+<div class="g ok"><p class="v">IPI = <button class="k">zero</button></p><p>e, no lugar, ganha <button class="k">crédito presumido de CBS</button></p></div>
+
+<h2>Treine com casos</h2>
+<div class="g"><p class="n" id="num"></p><p id="caso" style="margin:4px 0 12px;font-weight:600"></p>
+<div class="bs"><button class="b" id="sim">IPI zera</button><button class="b" id="nao">Não zera por esta regra</button><button class="b" id="prox">Próximo caso</button></div>
+<p id="fb" aria-live="polite" style="margin:12px 0 0;min-height:1.6em"></p></div>
+
+<h2>Quando rever</h2>
+<div class="g"><p style="margin:0">Amanhã, depois de 3 dias e depois de 7. Antes de olhar, toque em <b>Esconder e lembrar</b> e tente dizer cada <b>?</b>.</p></div>
+
+<h2>Sobre este quadro</h2>
+<div class="g"><details><summary>Por que foi montado assim (com as pesquisas)</summary>
+<ul>
+<li><b>Só 3 portas:</b> guardamos de cabeça <a href="https://pubmed.ncbi.nlm.nih.gov/11515286/">cerca de 4 blocos por vez</a> (Cowan, 2001).</li>
+<li><b>Caminho com setas:</b> estudar <a href="https://link.springer.com/doi/10.1007/s10648-017-9403-9">mapas de conceitos</a> ajuda, com efeito moderado.</li>
+<li><b>Cor e rótulo junto do dado:</b> <a href="https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf">sinalizar e aproximar texto e figura</a> (Mayer).</li>
+<li><b>Esconder e casos:</b> testar a memória <a href="https://pubmed.ncbi.nlm.nih.gov/16507066/">fixa mais que reler</a> (Roediger e Karpicke, 2006).</li>
+<li><b>Voltar em outros dias:</b> autoteste e revisão espaçada foram as <a href="https://www.aft.org/ae/fall2013/dunlosky">técnicas mais bem avaliadas</a> (Dunlosky, 2013).</li>
+</ul>
+<p class="n">As pesquisas sustentam os princípios; se este quadro funciona para você, só o seu teste dirá.</p></details></div>
+<p class="n" style="margin:12px 4px">Fonte da regra: <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm">LC 214/2025, art. 454</a>, conferida em 27/12/2026.</p>
+</main>
+<script>
+const $=x=>document.getElementById(x),ks=[...document.querySelectorAll('.k')],hb=$('hide');let on=false;
+hb.onclick=()=>{on=!on;ks.forEach(k=>k.classList.toggle('h',on));hb.textContent=on?'Mostrar tudo':'Esconder e lembrar';hb.setAttribute('aria-pressed',on)};
+ks.forEach(k=>k.onclick=()=>k.classList.remove('h'));
+const C=[
+['Ventilador. TIPI em 2023: 5%. Fabricado na ZFM em 2024.',1,'Passou pelas três portas.'],
+['Produto com TIPI de 10%, fabricado na ZFM em 2024.',0,'Parou na porta 1: não é menor que 6,5%.'],
+['TIPI de 3%. Não fabricava em 2024, mas teve projeto aprovado pelo CAS em março de 2023.',1,'Na porta 2 basta uma das duas opções.'],
+['Computador. TIPI de 4%, fabricado na ZFM em 2024.',0,'Parou na porta 3: é bem de TIC.'],
+['TIPI de exatamente 6,5%, fabricado na ZFM em 2024.',0,'Pegadinha: a lei diz inferior a 6,5%.'],
+['TIPI de 5%. Projeto aprovado em 2021 e nada fabricado em 2024.',0,'Parou na porta 2: o projeto é anterior a 2022.']];
+let i=0;
+function mostra(){$('num').textContent='Caso '+(i+1)+' de '+C.length;$('caso').textContent=C[i][0];$('fb').textContent=''}
+function resp(r){const ok=r===C[i][1];$('fb').textContent=(ok?'✅ Certo. ':'❌ Ainda não. ')+C[i][2];$('fb').style.color=ok?'var(--ok)':'var(--no)'}
+$('sim').onclick=()=>resp(1);$('nao').onclick=()=>resp(0);$('prox').onclick=()=>{i=(i+1)%C.length;mostra()};mostra();
+</script>
+</body>
+</html>

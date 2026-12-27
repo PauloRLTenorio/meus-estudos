@@ -33,7 +33,7 @@ table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}td,th{pa
 </style>
 </head>
 <body>
-<header><a href="./">‹ Concursos 2027</a> · <a href="/painel-receita/">Painel do dia</a> · <a href="/estudo-receita-estrategia/">Escolher capítulos</a><h1>Visão geral · Receita Federal, Analista-Tributário</h1></header>
+<header><a href="receita.html">‹ Receita Federal</a> · <a href="/painel-receita/">Painel do dia</a> · <a href="/estudo-receita-estrategia/">Escolher capítulos</a><h1>Visão geral · Receita Federal, Analista-Tributário</h1></header>
 <main>
 <div class="kpis" id="kpis"></div>
 <section class="card"><h2>Matérias: onde vai o seu tempo</h2>
@@ -43,8 +43,8 @@ table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}td,th{pa
 <section class="card"><h2>Um dia típico (com questões e revisão)</h2><div class="dias" id="dias"></div></section>
 <section class="card"><details><summary>Ver em tabela</summary><div id="tab"></div></details></section>
 </main>
-<script src="/painel-receita/gerar.js?v=1"></script>
-<script src="/painel-receita/estado.js?v=3"></script>
+<script src="/painel-receita/gerar.js?v=6"></script>
+<script src="/painel-receita/estado.js?v=6"></script>
 <script src="/painel-receita/nuvem.js?v=2"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -78,7 +78,7 @@ function render(){
   if(s.rev)lista.push({nome:'Revisão final e simulado',pts:0,curso:'',x:s.rev});
   const max=Math.max(...lista.map(d=>d.x.l+d.x.q+d.x.r));
   $('mats').innerHTML=lista.map(d=>{const x=d.x,t=x.l+x.q+x.r,p=Math.round(x.feito/t*100),b=(v,c)=>v?'<i style="width:'+v/max*100+'%;background:var(--'+c+')"></i>':'';
-    return '<div class="m"><div class="mh"><b>'+d.nome+'</b><span><b>'+h(t)+'</b>'+(d.pts?' · '+d.pts+' pts':'')+'</span></div><div class="bar">'+b(x.l,'l')+b(x.q,'q')+b(x.r,'r')+'</div><small>'+(x.l?h(x.l)+' leitura · ':'')+h(x.q)+' questões'+(x.r?' · '+h(x.r)+' revisão':'')+' · de '+br(x.ini)+' a '+br(x.fim)+' · '+p+'% feito</small><div class="prog"><i style="width:'+p+'%"></i></div></div>'}).join('');
+    return '<div class="m"><div class="mh"><b>'+d.nome+'</b><span><b>'+h(t)+'</b>'+(d.ptsTxt?' · '+d.ptsTxt:d.pts?' · '+d.pts+' pts':'')+'</span></div><div class="bar">'+b(x.l,'l')+b(x.q,'q')+b(x.r,'r')+'</div><small>'+(x.l?h(x.l)+' leitura · ':'')+h(x.q)+' questões'+(x.r?' · '+h(x.r)+' revisão':'')+' · de '+br(x.ini)+' a '+br(x.fim)+' · '+p+'% feito</small><div class="prog"><i style="width:'+p+'%"></i></div></div>'}).join('');
   const ws=Object.keys(sem).sort(),mw=Math.max(...ws.map(k=>sem[k].l+sem[k].q+sem[k].r));
   $('sem').innerHTML=ws.map(k=>{const w=sem[k],seg=(v,c)=>v?'<i style="height:'+v/mw*100+'%;background:var(--'+c+')"></i>':'';
     const atual=hoje>=k&&(new Date(hoje)-new Date(k))/864e5<7;
