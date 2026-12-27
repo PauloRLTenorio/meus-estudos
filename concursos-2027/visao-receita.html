@@ -43,8 +43,8 @@ table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}td,th{pa
 <section class="card"><h2>Um dia típico (com questões e revisão)</h2><div class="dias" id="dias"></div></section>
 <section class="card"><details><summary>Ver em tabela</summary><div id="tab"></div></details></section>
 </main>
-<script src="/painel-receita/gerar.js?v=7"></script>
-<script src="/painel-receita/estado.js?v=7"></script>
+<script src="/painel-receita/gerar.js?v=8"></script>
+<script src="/painel-receita/estado.js?v=8"></script>
 <script src="/painel-receita/nuvem.js?v=2"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -67,7 +67,7 @@ function render(){
     const w=sem[k]=sem[k]||z();
     if(v.itens[0]&&v.itens[0].disc!=='rev')dd[dt.getDay()].push(v.leit+v.ques);
     v.itens.forEach(i=>{const x=s[i.disc]=s[i.disc]||z(),fim=i.disc==='rev';
-      const r=i.rev||fim?i.min:0,q=fim?i.min*.5:i.rev?0:i.e?i.qm:i.min*(P.fator-1),l=i.rev||fim?0:i.e?i.min-i.qm:i.min;
+      const l=i.rev||fim?0:i.min,r=i.rev?i.min:fim?i.min:0,q=fim?i.min*.5:i.rev?0:i.min*(P.fator-1);
       [x,w].forEach(o=>{o.l+=l;o.q+=q;o.r+=r});
       if(F.has(i.id))x.feito+=l+q+r;x.ini=x.ini||d;x.fim=d;});
   });
