@@ -37,7 +37,9 @@ try {
         href: `#${p.id}`,
         classe: 'pasta',
         extra: `<ul class="itens">${dentro(p.id).map((e) => `<li>${esc(e.icone)} ${esc(e.titulo)}</li>`).join('')}</ul>`,
-      })).join('') + estudos.filter((e) => !pastas.some((p) => p.id === e.pasta)).map((e) => cartao(e)).join('');
+      })).join('') + estudos.filter((e) => !e.topo && !pastas.some((p) => p.id === e.pasta)).map((e) => cartao(e)).join('');
+      // quem tem "topo" no estudos.json vem antes de tudo
+      lista.innerHTML = estudos.filter((e) => e.topo).map((e) => cartao(e)).join('') + lista.innerHTML;
     }
   };
   addEventListener('hashchange', () => { mostrar(); scrollTo(0, 0); });

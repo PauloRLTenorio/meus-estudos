@@ -57,7 +57,14 @@
     },
     {
      "nome": "Imposto Seletivo (LC 214)",
-     "itens": []
+     "itens": [
+      {
+       "titulo": "Imposto Seletivo: para onde vai o dinheiro",
+       "descricao": "Constituição, art. 159. Os 60% repartidos, esconder e lembrar e 7 casos.",
+       "url": "imposto-seletivo-reparticao.html",
+       "criado": "2026-12-27"
+      }
+     ]
     }
    ]
   },
