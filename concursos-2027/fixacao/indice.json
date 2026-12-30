@@ -52,17 +52,17 @@
    "nome": "Legislação Tributária sobre o Consumo (LTC)",
    "assuntos": [
     {
-     "nome": "ADCT art. 130: alíquotas de referência",
+     "nome": "ADCT art. 130: tributos",
      "itens": [
       {
-       "titulo": "Mapa visual do art. 130 do ADCT",
-       "descricao": "Visão geral numa tela: quem troca o quê, quem fixa e os anos.",
+       "titulo": "ADCT art. 130: o artigo com o nome de cada tributo",
+       "descricao": "O texto com o tributo ao lado de cada número, e o mapa visual.",
        "url": "adct-130-mapa.html",
        "criado": "2026-12-30"
       },
       {
-       "titulo": "ADCT art. 130: que tributo é cada artigo?",
-       "descricao": "Item 1.10. Dicionário artigo → tributo, esconder e lembrar e 7 casos.",
+       "titulo": "Teste: que tributo é cada artigo?",
+       "descricao": "Esconder e lembrar e 7 casos.",
        "url": "adct-130-aliquotas.html",
        "criado": "2026-12-30"
       }
