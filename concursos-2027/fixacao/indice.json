@@ -52,6 +52,17 @@
    "nome": "Legislação Tributária sobre o Consumo (LTC)",
    "assuntos": [
     {
+     "nome": "1 LTC - Aula 00 - A Reforma na CF/88",
+     "itens": [
+      {
+       "titulo": "ADCT art. 130: que tributo é cada artigo?",
+       "descricao": "Item 1.10. Dicionário artigo → tributo, esconder e lembrar e 7 casos.",
+       "url": "adct-130-aliquotas.html",
+       "criado": "2026-12-30"
+      }
+     ]
+    },
+    {
      "nome": "CBS (LC 214)",
      "itens": []
     },
