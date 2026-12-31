@@ -65,11 +65,22 @@
        "descricao": "Esconder e lembrar e 7 casos.",
        "url": "adct-130-aliquotas.html",
        "criado": "2026-12-30"
-      },
+      }
+     ]
+    },
+    {
+     "nome": "Quadrinhos: ADCT art. 130",
+     "itens": [
       {
-       "titulo": "Quadrinho: que regimes são esses? (§ 2º)",
+       "titulo": "§ 2º: que regimes são esses?",
        "descricao": "Téo pergunta, a professora Lia explica. 7 quadros.",
        "url": "adct-130-s2-quadrinho.html",
+       "criado": "2026-12-31"
+      },
+      {
+       "titulo": "§ 9º: cobrança antes do período",
+       "descricao": "Téo e a professora Lia. 5 quadros e um teste.",
+       "url": "adct-130-s9-quadrinho.html",
        "criado": "2026-12-31"
       }
      ]
